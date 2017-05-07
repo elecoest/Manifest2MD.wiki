@@ -1,0 +1,2 @@
+# Component Configuration
+{parameters}
